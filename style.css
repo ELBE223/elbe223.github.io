@@ -48,7 +48,11 @@ h1{font-size:clamp(3.2rem,6.34vw,5.88rem);white-space:nowrap;letter-spacing:-.06
 .subjects span{color:var(--warm);padding:0 .39em;font-weight:700}
 .bio{grid-area:bio;align-self:start;padding-top:1.36rem}
 .bio p{font-size:clamp(1rem,1.26vw,1.16rem);line-height:1.68;color:#c2d5ce;max-width:29.5em;text-wrap:pretty}
-.cta{width:fit-content;font-size:1rem;font-weight:700;background:var(--warm);color:#112f26;padding:.87rem 1.65rem;min-height:3.18rem;border-radius:3rem;margin-top:2rem}
+.hero-actions{display:flex;align-items:center;gap:.8rem 1.65rem;flex-wrap:wrap;margin-top:2rem}
+.cv-link{display:inline-flex;align-items:center;gap:.53rem;min-height:2.9rem;font-size:.985rem;font-weight:700;white-space:nowrap}
+.cv-link svg{color:var(--warm);flex:none}
+.cv-link:hover{color:var(--warm);text-decoration:underline}
+.cta{width:fit-content;font-size:1rem;font-weight:700;background:var(--warm);color:#112f26;padding:.87rem 1.65rem;min-height:3.18rem;border-radius:3rem}
 .cta:hover{background:#ffdbaf}
 figure{grid-area:illustration;position:relative;align-self:center;width:111%;margin:1% -9% 0 -2%}
 .fox{
@@ -81,6 +85,10 @@ article p{max-width:50ch;color:#3c554c;font-size:1.07rem;line-height:1.7;margin-
   .subjects span{padding:0 .25em}
   figure{width:116%;margin-left:-4%}
 }
+@media(min-width:901px) and (max-width:1000px){
+  .hero-actions{column-gap:1.2rem}
+  .cta{padding-inline:1.15rem}
+}
 @media(max-width:900px){
   .wrap{width:87%}
   .bar{min-height:5.25rem}
@@ -92,7 +100,7 @@ article p{max-width:50ch;color:#3c554c;font-size:1.07rem;line-height:1.7;margin-
   figcaption{font-size:.875rem;right:13%}
   .bio{padding-top:.2rem;align-self:center}
   .bio p{max-width:34rem;text-wrap:balance}
-  .cta{margin:1.5rem auto 0}
+  .hero-actions{justify-content:center;margin-top:1.5rem}
   .work{gap:5%}
   .category{letter-spacing:.065em}
 }
@@ -119,10 +127,16 @@ article p{max-width:50ch;color:#3c554c;font-size:1.07rem;line-height:1.7;margin-
   .bio p{font-size:1rem;line-height:1.63;text-wrap:pretty}
   figure{width:109%;margin:.62rem 0 .45rem}
   figcaption{bottom:3%;font-size:.82rem}
+  .hero-actions{gap:.55rem 1.2rem}
   .cta{min-height:3rem;padding:.76rem 1.48rem}
   nav{gap:1rem}
   .category{font-size:.875rem}
   h2{font-size:2.22rem}
+}
+@media(max-width:430px){
+  .hero-actions{gap:.4rem 1rem}
+  .hero-actions a{font-size:.9rem}
+  .cta{padding-inline:.95rem}
 }
 @media(max-width:385px){
   .brand span{display:none}
