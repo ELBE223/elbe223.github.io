@@ -64,7 +64,7 @@ figure{grid-area:illustration;position:relative;align-self:center;width:111%;mar
 }
 figcaption{gap:.7rem;position:absolute;bottom:5%;right:14%;font:italic 400 .96rem var(--serif);color:#c3d4b8}
 figcaption span{display:inline-block;width:2.4rem;height:1px;background:#a5bba0;opacity:.72}
-#projects,footer{background:var(--paper);color:var(--forest)}
+#projects,#contact,footer{background:var(--paper);color:var(--forest)}
 #projects{scroll-margin-top:-1rem;padding:clamp(3rem,5.3vw,5rem) 0 clamp(4rem,7vw,6.5rem)}
 h2{font-size:clamp(2.5rem,4.2vw,3.8rem);margin-bottom:clamp(2rem,3vw,3rem)}
 .work{display:grid;grid-template-columns:1fr 1fr;gap:7%}
@@ -76,6 +76,11 @@ article p{max-width:50ch;color:#3c554c;font-size:1.07rem;line-height:1.7;margin-
 .source,.foot a{font-weight:700;text-decoration:underline;text-decoration-thickness:1px}
 .source{margin-top:auto;padding:.45rem 0}
 .source:hover,.foot a:hover{color:#994412;text-decoration-thickness:2px}
+#contact{padding-bottom:clamp(3.5rem,6vw,5.5rem)}
+.contact{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:1rem 2rem}
+.contact h2{margin-bottom:0}
+.mail{font:400 clamp(1.25rem,2.4vw,2.1rem)/1.3 var(--serif);letter-spacing:-.025em;text-decoration:underline;text-decoration-thickness:1px;overflow-wrap:anywhere}
+.mail:hover{color:#994412;text-decoration-thickness:2px}
 .foot{border-top:1px solid #c1ccc4;padding-block:1.8rem;font-size:.94rem;color:#456359}
 @media(min-width:1650px){.hero{min-height:min(65vh,56rem)}}
 @media(min-width:901px) and (max-width:1070px){
@@ -93,7 +98,8 @@ article p{max-width:50ch;color:#3c554c;font-size:1.07rem;line-height:1.7;margin-
   .wrap{width:87%}
   .bar{min-height:5.25rem}
   .hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding:3.8rem 0 4.6rem}
-  h1{font-size:clamp(3.2rem,10vw,5rem)}
+  .intro{align-self:center}
+  h1{font-size:clamp(3.2rem,10vw,5rem);margin-left:0}
   .role{font-size:clamp(1.45rem,4.1vw,2rem)}
   .subjects{font-size:1rem;margin-top:1rem}
   figure{width:min(105%,34rem);margin:.35rem 0 -.3rem}
@@ -130,6 +136,7 @@ article p{max-width:50ch;color:#3c554c;font-size:1.07rem;line-height:1.7;margin-
   .hero-actions{gap:.55rem 1.2rem}
   .cta{min-height:3rem;padding:.76rem 1.48rem}
   nav{gap:1rem}
+  .nav-about{display:none}
   .category{font-size:.875rem}
   h2{font-size:2.22rem}
 }
