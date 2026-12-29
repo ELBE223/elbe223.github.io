@@ -74,7 +74,9 @@ article{border-top:1px solid #afc1b6;padding:2rem 0 0;display:flex;flex-directio
 h3{margin:1.3rem 0 .88rem;font-size:clamp(1.84rem,2.55vw,2.46rem);letter-spacing:-.04em}
 article p{max-width:50ch;color:#3c554c;font-size:1.07rem;line-height:1.7;margin-bottom:1.28rem;text-wrap:pretty}
 .source,.foot a{font-weight:700;text-decoration:underline;text-decoration-thickness:1px}
+.project-links{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:1.35rem;margin-top:auto}
 .source{margin-top:auto;padding:.45rem 0}
+.project-links .source{margin-top:0}
 .source:hover,.foot a:hover{color:#994412;text-decoration-thickness:2px}
 #contact{padding-bottom:clamp(3.5rem,6vw,5.5rem)}
 .contact{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:1rem 2rem}

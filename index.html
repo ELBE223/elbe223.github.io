@@ -6,10 +6,32 @@
   <meta name="theme-color" content="#0a2f28">
   <title>Lucas Beseler — Geographer &amp; Data Analyst</title>
   <meta name="description" content="Lucas Beseler is a geographer and data analyst based in Cologne, Germany, working across spatial data science, machine learning and ecology.">
+  <link rel="canonical" href="https://lucasbeseler.de/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lucas Beseler — Geographer &amp; Data Analyst">
+  <meta property="og:description" content="Spatial data science, machine learning and ecological research in Cologne, Germany. Explore my work on animal behaviour and acoustic bird monitoring.">
+  <meta property="og:url" content="https://lucasbeseler.de/">
+  <meta property="og:image" content="https://lucasbeseler.de/assets/red-fox.webp">
+  <meta property="og:image:alt" content="An engraved illustration of a red fox walking through grasses against fine contour lines.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://lucasbeseler.de/",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://lucasbeseler.de/#name",
+      "name": "Lucas Beseler",
+      "url": "https://lucasbeseler.de/",
+      "description": "Geographer and data analyst based in Cologne, Germany.",
+      "sameAs": ["https://github.com/ELBE223"]
+    }
+  }
+  </script>
   <link rel="icon" type="image/svg+xml" href="./assets/contours.svg">
   <link rel="preload" href="./assets/fonts/fraunces.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="./assets/fonts/dm-sans.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="./style.css?v=97a3fe336d">
+  <link rel="stylesheet" href="./style.css?v=138c293f7f">
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -68,8 +90,8 @@
               Animal behaviour
             </div>
             <h3>Beyond Training Data</h3>
-            <p>Can a model recognise animal behaviour in data from a different study? I tested six machine learning models on accelerometer data from nine mammal species.</p>
-            <a class="source" href="https://github.com/ELBE223/accelerometer-behavior-generalization" aria-label="View Beyond Training Data on GitHub">View on GitHub</a>
+            <p>Can a model trained in one study recognise animal behaviour in another? I tested six machine learning models on 11 accelerometer datasets from nine mammal species.</p>
+            <a class="source" href="https://github.com/ELBE223/accelerometer-behavior-generalization">Animal behaviour models on GitHub</a>
           </article>
           <article>
             <div class="category">
@@ -79,8 +101,11 @@
               Bioacoustics
             </div>
             <h3>Listening to Biodiversity</h3>
-            <p>Do microphones and field observers detect the same birds? I compared BirdNET detections from audio recordings with point counts across 11 agricultural fields.</p>
-            <a class="source" href="https://github.com/ELBE223/Passive_Acoustic_Monitoring_Analysis" aria-label="View Listening to Biodiversity on GitHub">View on GitHub</a>
+            <p>We used BirdNET to analyse recordings from 11 winter wheat fields in Saxony-Anhalt, Germany. After validation, passive acoustic monitoring detected 74% more bird species on average than point counts.</p>
+            <div class="project-links">
+              <a class="source" href="https://doi.org/10.1016/j.ecolind.2026.115358">Read the paper in <i>Ecological Indicators</i></a>
+              <a class="source" href="https://github.com/ELBE223/Passive_Acoustic_Monitoring_Analysis">BirdNET analysis on GitHub</a>
+            </div>
           </article>
         </div>
       </div>
